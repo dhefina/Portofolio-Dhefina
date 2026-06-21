@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ᰔᩚ Cia's Little Word ʚɞ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>⋆｡‧˚ʚCia's Little Wordɞ˚‧｡⋆</h2>
+    <ul>
+        <li><a href="#" id="btn-preview" class="active-tab" onclick="showPreviewMode()">🏠 Preview</a></li>
+        <li><a href="#" id="btn-full" onclick="showFullMode()">✨ Full Version</a></li>
+    </ul>
+  </nav>
+
+  <div id="preview-content">
+    <section id="home">
+      <h1>ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ ! ᰔ ִ ׄ</h1>
+      <h2>Future Programmer, Creative Designer and Dreamer ૮₍˶ᵔ ᵕ ᵔ˶ ₎ა</h2>
+      <p>
+        𝜗ৎ Creating cute things with love and imagination ✮⋆˙
+      </p>
+    </section>
+    
+    <section id="about">
+      <h2>⋆˚✿ About Me 𐙚⋆˚</h2>
+      <div class="profile-header">
+        <div class="circular-frame">
+        <img src="fotoaku.jpeg" alt="Foto Cia" class="profile-photo">
+        </div>
+    </div>
+       <p>
+         Hello! My name is Dhefina Marchia Gusman Mustari, but you can call me Cia ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧.<br>
+         I am a 16-year-old student at SMKN 1 Cianjur majoring in Software and Game Development (PPLG).<br><br>
+         I love designing, learning programming, and creating cute things 🌷💕.<br>
+         Besides coding, I enjoy playing games, editing designs, and exploring new ideas.ᓚ₍⑅^..^₎♡<br><br>
+         ⋆ ˚｡⋆ My dream is to become a skilled programmer and creative designer who can create useful and beautiful applications ୨୧˚<br>
+         <button onclick="showFullMode()"> Let's Get To Know Me! </button>
+      </p>
+    </section>
+  </div>
+
+  <div id="bonus-content">
+    <section id="skills">
+      <h2>⋆⭒˚.⋆ Skills ⋆⭒˚.⋆</h2> 
+      <ul>
+          <li>💻 HTML (Beginner)</li>
+          <li>🎨 CSS (Beginner)</li>
+          <li>⚡ JavaScript (Beginner)</li>
+          <li>🖌 Canva</li>
+          <li>🎨 Figma</li>
+          <li>🖼 Adobe Photoshop</li>
+          <li>✨ Adobe Illustrator</li>
+          <li>⌨ Fast Typing (217 KPM)</li>
+          <li>💕 Creativity</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+     <h2>⋆୨୧ Projects ˚୨୧⋆</h2>  
+     <ul>
+          <li> HTML Exercises (˵ •̀ ᴗ - ˵ ) ✧</li>
+          <li> CSS Exercises ₍ᐢ.  ̫.ᐢ₎</li>
+          <li> JavaScript Exercises (◍•ᴗ•◍)</li>
+          <li> Algorithm Assignment („• ֊ •„)</li>
+          <li> UI Design with Figma૮₍˶Ó﹏Ò ⑅₎ა</li>
+          <li> T-Shirt Design with Photoshop •ﻌ•</li>
+          <li> Character Game Design with Adobe Illustratorദ്ദി◝ ⩊ ◜.ᐟ</li>
+          <li> Simple Game Development using Construct"૮₍ ˶•⤙•˶ ₎ა</li>
+          <li>Pitch Deck Design₍^. .^₎⟆</li>
+     </ul>
+    </section>
+
+    <section id="favorites">
+      <h2> ₊˚⊹♡ Favorite ₍ᐢ. .ᐢ₎ 
+      <ul>
+          <li>🩵🌸 Soft Pink & Soft Blue</li>
+          <li>ᵔ ᵕ ᵔFavorite Character : Cinnamoroll, Nagi Seishiro, Granger, Gusion, Fredrinn</li>
+          <li>🎬 Favorite Drama : Lovely Runner & True Beauty</li>
+          <li>🎮 Hobbies : Playing ML, Designing, Coding</li>
+          <li>🍜 Favorite Foods : Pempek, Dimsum Mentai, Udang Asam Manis, Gurame Asam Manis</li>
+      </ul>
+      </h2>
+    </section>
+
+    <section id="contact">
+      <h2> Contact₍ᵔ.˛.ᵔ₎</h2>
+      <p>📧 Email : marchiadhefina@gmail.com</p>
+      <p>📸 Instagram : @piwpiwlilyaa</p>
+      <p>💻 GitHub : dhefina</p>
+    </section>
+  </div> 
+
+  <footer>
+    <p>
+      ᰔ Made with lOove by CiaImoUmur16 ʚଓ
+    </p>
+  </footer>
+
+  <script>
+    function showFullMode() {
+      document.getElementById('preview-content').style.display = 'none';
+      document.getElementById('bonus-content').style.display = 'block';
+      document.getElementById('btn-full').style.color = '#ff9fc5';
+      document.getElementById('btn-preview').style.color = '#ff8eb5';
+      window.scrollTo({ top: 0 });
+    }
+
+    function showPreviewMode() {
+      document.getElementById('preview-content').style.display = 'block';
+      document.getElementById('bonus-content').style.display = 'none';
+      document.getElementById('btn-preview').style.color = '#ff9fc5';
+      document.getElementById('btn-full').style.color = '#ff8eb5';
+      
+      window.scrollTo({ top: 0 });
+    }
+  </script>
+</body>
+</html>
